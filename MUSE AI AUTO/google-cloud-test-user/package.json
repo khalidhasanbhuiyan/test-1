@@ -1,0 +1,9 @@
+{
+  "name": "local-google-test-user-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local, user-supervised Google Cloud test-user UI automation proof of concept",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": { "playwright-core": "1.66.1" }
+}

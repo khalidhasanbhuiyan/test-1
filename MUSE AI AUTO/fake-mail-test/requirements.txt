@@ -1,0 +1,4 @@
+telethon>=1.36,<2
+google-auth-oauthlib>=1.2,<2
+google-api-python-client>=2.150,<3
+keyring>=25,<26
